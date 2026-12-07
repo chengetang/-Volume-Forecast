@@ -419,7 +419,7 @@ stations = [
         "name": "G6T",
         "pickup_time": "4:00",
         "platform": "Platform 32",
-        "webhook": "https://open.feishu.cn/open-apis/bot/v2/hook/fe7a2762-e23a-48e8-9194-02904871270a"
+        "webhook": "https://open.feishu.cn/open-apis/bot/v2/hook/84df18ab-0053-4856-b67d-c73e17344e6e"
     },
     
     # {
